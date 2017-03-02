@@ -1,24 +1,23 @@
-# Translations template for PROJECT.
+# Turkish translations for PROJECT.
 # Copyright (C) 2017 ORGANIZATION
 # This file is distributed under the same license as the PROJECT project.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2017.
-# 
+#
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2017-02-23 10:00-0500\n"
+"POT-Creation-Date: 2017-03-02 13:21+0100\n"
 "PO-Revision-Date: 2017-02-24 11:24+0000\n"
 "Last-Translator: Selim Şumlu <selim@sum.lu>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: tr\n"
+"Language-Team: tr <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(((n == 1)) ? 0 : 1)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.3.4\n"
-"X-Generator: Pontoon\n"
 
 #. This text is shown in the URL bar when it's empty
 msgctxt "urlbar_hint"
@@ -46,24 +45,10 @@ msgctxt "search_hint"
 msgid "Search for %1$s"
 msgstr "%1$s terimini ara"
 
-#. Menu item: Navigate back (in browser)
-msgctxt "menu_back"
-msgid "Back"
-msgstr "Geri"
-
-#. Menu item: Navigate forward (in browser)
-msgctxt "menu_forward"
-msgid "Forward"
-msgstr "İleri"
-
-#. Menu item: Refresh / Reload the currently visible page
-msgctxt "menu_refresh"
-msgid "Refresh"
-msgstr "Yenile"
-
 #. Menu item: Share the currently visible page
+#, fuzzy
 msgctxt "menu_share"
-msgid "Share"
+msgid "Share…"
 msgstr "Paylaş"
 
 #. Menu item: Open the currently visible page in another browser
@@ -130,3 +115,60 @@ msgstr "Anonim kullanım verilerini gönder"
 msgctxt "preference_mozilla_telemetry_summary"
 msgid "Learn more"
 msgstr "Daha fazla bilgi al"
+
+#. Content description (not visible, for screen readers etc.): Clear text in
+#. URL bar
+msgctxt "content_description_clear_input"
+msgid "Clear input"
+msgstr ""
+
+#. Content description (not visible, for screen readers etc.): Clicking on the
+#. website overlay      while in typing mode will dismiss and go back to the
+#. browser. This text will be read when the      overlay if focused. See
+#. https://github.com/mozilla-mobile/focus-android/issues/50
+msgctxt "content_description_dismiss_input"
+msgid "Dismiss"
+msgstr ""
+
+#. Content description (not visible, for screen readers etc.): Erase button:
+#. Erase the browsing      history and go back to the home screen.
+msgctxt "content_description_erase"
+msgid "Erase browsing history"
+msgstr ""
+
+#. Content description (not visible, for screen readers etc.): Lock icon
+#. showed in the URL bar for      https pages..
+msgctxt "content_description_lock"
+msgid "Secure connection"
+msgstr ""
+
+#. This text is not visible. Instead it will be read by the accessibility
+#. service once we start      loading a website
+msgctxt "accessibility_announcement_loading"
+msgid "Loading"
+msgstr ""
+
+#. This text is not visible. Instead it will be read by the accessibility
+#. service once we      finished loading a website
+msgctxt "accessibility_announcement_loading_finished"
+msgid "Website loaded"
+msgstr ""
+
+#. Content description (not visible, for screen readers etc.): "Three dot"
+#. menu button.
+msgctxt "content_description_menu"
+msgid "More options"
+msgstr ""
+
+#. Content description (not visible, for screen readers etc.): Navigate
+#. forward (browsing history)
+msgctxt "content_description_forward"
+msgid "Navigate forward"
+msgstr ""
+
+#. Content description (not visible, for screen readers etc.): Reload current
+#. website
+msgctxt "content_description_reload"
+msgid "Reload website"
+msgstr ""
+
