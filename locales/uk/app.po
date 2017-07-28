@@ -2,23 +2,27 @@
 # Copyright (C) 2017 ORGANIZATION
 # This file is distributed under the same license as the PROJECT project.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2017.
-# 
+#
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2017-07-07 16:59+0200\n"
+"POT-Creation-Date: 2017-07-28 13:42+0200\n"
 "PO-Revision-Date: 2017-07-08 20:08+0000\n"
 "Last-Translator: Artem Polivanchuk <a.polivanchuk@outlook.com>\n"
-"Language-Team: uk <LL@li.org>\n"
 "Language: uk\n"
+"Language-Team: uk <LL@li.org>\n"
+"Plural-Forms: nplurals=4; plural=(((((0 == 0)) && (((n % 10) >= 2 && (n %"
+" 10) <= 4))) && (!(((n % 100) >= 12 && (n % 100) <= 14)))) ? 1 : (((((0 "
+"== 0)) && (((n % 10) == 0))) || (((0 == 0)) && (((n % 10) >= 5 && (n % "
+"10) <= 9)))) || (((0 == 0)) && (((n % 100) >= 11 && (n % 100) <= 14)))) ?"
+" 2 : ((((0 == 0)) && (((n % 10) == 1))) && (!(((n % 100) == 11)))) ? 0 : "
+"3)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "Generated-By: Babel 2.4.0\n"
-"X-Generator: Pontoon\n"
 
 #. Label used for buttons, e.g. in dialogs
 msgctxt "action_cancel"
@@ -80,6 +84,12 @@ msgctxt "menu_open_with_a_browser"
 msgid "Open with…"
 msgstr "Відкрити в…"
 
+#. Menu item: Add the current page as a shortcut to the device's home screen
+#. (launcher).
+msgctxt "menu_add_to_home_screen"
+msgid "Add to Home screen"
+msgstr ""
+
 msgctxt "menu_settings"
 msgid "Settings"
 msgstr "Налаштування"
@@ -126,6 +136,12 @@ msgctxt "notification_action_open"
 msgid "Open"
 msgstr "Відкрити"
 
+#. Notification action to erase the current browsing session AND switch to
+#. Focus (bring it          to the foreground)
+msgctxt "notification_action_erase_and_open"
+msgid "Erase and Open"
+msgstr ""
+
 #. On Android 7+ users can add a shortcut for erasing the browsing history to
 #. the home screen.          This is the label for this shortcut. Android
 #. recommends a maximum length of 10 characters.
@@ -156,21 +172,25 @@ msgid ""
 "  <ul>\n"
 "    <li>Search and browse right in the app</li>\n"
 "    <li>Block trackers (or update settings to allow trackers)</li>\n"
-"    <li>Erase to delete cookies as well as search and browsing history</li>\n"
+"    <li>Erase to delete cookies as well as search and browsing "
+"history</li>\n"
 "  </ul>\n"
 "</p>\n"
-"<p>%1$s is produced by Mozilla. Our mission is to foster a healthy, open Internet.<br/>\n"
+"<p>%1$s is produced by Mozilla. Our mission is to foster a healthy, open "
+"Internet.<br/>\n"
 "<a href=\"%2$s\">Learn more</a></p>"
 msgstr ""
 "<p>%1$s надає вам контроль.</p>\n"
 "<p>Використовуйте його в якості приватного браузера:\n"
 "  <ul>\n"
 "    <li>Здійснюйте пошук і перегляд безпосередньо в програмі</li>\n"
-"    <li>Блокуйте стеження (або змініть налаштування, щоб дозволити його)</li>\n"
+"    <li>Блокуйте стеження (або змініть налаштування, щоб дозволити "
+"його)</li>\n"
 "    <li>Видаляйте куки, а також історію пошуку та перегляду</li>\n"
 "  </ul>\n"
 "</p>\n"
-"<p>%1$s створено в Mozilla. Нашою місією є сприяння розвитку здорового та відкритого Інтернету.<br/>\n"
+"<p>%1$s створено в Mozilla. Нашою місією є сприяння розвитку здорового та"
+" відкритого Інтернету.<br/>\n"
 "<a href=\"%2$s\">Докладніше</a></p>"
 
 msgctxt "preference_category_search"
@@ -232,10 +252,12 @@ msgstr "Під прикриттям"
 #. content to show up in the "recent apps" screen      and prevents the user
 #. from taking screenshots or casting the app to other displays. %1$s will be
 #. replaced with the      name of the app (e.g. Firefox Focus).
-#, c-format
+#, fuzzy
 msgctxt "preference_privacy_secure_mode_summary"
-msgid "Turn off stealth mode to take screenshots and see sites you’ve visited using %1$s in your Recent Apps list"
-msgstr "Вимкніть режим під прикриттям, щоб робити знімки екрану і бачити сайти, відвідані вами з %1$s у списку останніх програм"
+msgid "Hide webpages when switching apps"
+msgstr ""
+"Вимкніть режим під прикриттям, щоб робити знімки екрану і бачити сайти, "
+"відвідані вами з %1$s у списку останніх програм"
 
 msgctxt "preference_category_performance"
 msgid "Performance"
@@ -398,8 +420,12 @@ msgstr "Знайдіть програму, яка може відкрити по
 #. Google Play).
 #, c-format
 msgctxt "external_app_prompt_no_app"
-msgid "None of the apps on your device are able to open this link. You can leave %1$s to search %2$s for an app that can."
-msgstr "Жодна з програм на вашому пристрої не здатна відкрити це посилання. Ви можете вийти з %1$s для пошуку відповідної програми у %2$s."
+msgid ""
+"None of the apps on your device are able to open this link. You can leave"
+" %1$s to search %2$s for an app that can."
+msgstr ""
+"Жодна з програм на вашому пристрої не здатна відкрити це посилання. Ви "
+"можете вийти з %1$s для пошуку відповідної програми у %2$s."
 
 #. This label is shown above a list of apps that can be used to open a given
 #. link
@@ -457,13 +483,17 @@ msgstr "Не вдалося з'єднатися"
 msgctxt "error_connectionfailure_message"
 msgid ""
 "<ul>\n"
-"        <li>The site could be temporarily unavailable or too busy. Try again in a few moments.</li>\n"
-"        <li>If you are unable to load any pages, check your mobile device’s data or Wi-Fi connection.</li>\n"
+"        <li>The site could be temporarily unavailable or too busy. Try "
+"again in a few moments.</li>\n"
+"        <li>If you are unable to load any pages, check your mobile "
+"device’s data or Wi-Fi connection.</li>\n"
 "      </ul>"
 msgstr ""
 "<ul>\n"
-"        <li>Сайт може бути тимчасово недоступний або перевантажений. Спробуйте знову через деякий час.</li>\n"
-"        <li>Якщо ви не можете завантажити жодної сторінки, перевірте з'єднання вашого пристрою з мобільною або Wi-Fi мережею.</li>\n"
+"        <li>Сайт може бути тимчасово недоступний або перевантажений. "
+"Спробуйте знову через деякий час.</li>\n"
+"        <li>Якщо ви не можете завантажити жодної сторінки, перевірте "
+"з'єднання вашого пристрою з мобільною або Wi-Fi мережею.</li>\n"
 "      </ul>"
 
 msgctxt "error_timeout_title"
@@ -480,14 +510,16 @@ msgid ""
 "        <li>Check the address for typing errors such as\n"
 "          <strong>ww</strong>.example.com instead of\n"
 "          <strong>www</strong>.example.com</li>\n"
-"        <li>If you are unable to load any pages, check your device’s data or Wi-Fi connection.</li>\n"
+"        <li>If you are unable to load any pages, check your device’s data"
+" or Wi-Fi connection.</li>\n"
 "      </ul>"
 msgstr ""
 "<ul>\n"
 "        <li>Перевірте адресу на помилки, такі як\n"
 "          <strong>ww</strong>.example.com замість\n"
 "          <strong>www</strong>.example.com</li>\n"
-"        <li>Якщо ви не можете завантажити жодної сторінки, перевірте з'єднання вашого пристрою з мобільною або Wi-Fi мережею.</li>\n"
+"        <li>Якщо ви не можете завантажити жодної сторінки, перевірте "
+"з'єднання вашого пристрою з мобільною або Wi-Fi мережею.</li>\n"
 "      </ul>"
 
 msgctxt "error_malformedURI_title"
@@ -497,13 +529,17 @@ msgstr "Формат адреси неправильний"
 msgctxt "error_malformedURI_message"
 msgid ""
 "<ul>\n"
-"  <li>Web addresses are usually written like <strong>http://www.example.com/</strong></li>\n"
-"  <li>Make sure that you’re using forward slashes (i.e. <strong>/</strong>).</li>\n"
+"  <li>Web addresses are usually written like "
+"<strong>http://www.example.com/</strong></li>\n"
+"  <li>Make sure that you’re using forward slashes (i.e. "
+"<strong>/</strong>).</li>\n"
 "</ul>"
 msgstr ""
 "<ul>\n"
-"  <li>Веб-адреси зазвичай записуються у вигляді <strong>http://www.example.com/</strong></li>\n"
-"  <li>Переконайтеся, що ви використовуєте дробову риску (тобто <strong>/</strong>).</li>\n"
+"  <li>Веб-адреси зазвичай записуються у вигляді "
+"<strong>http://www.example.com/</strong></li>\n"
+"  <li>Переконайтеся, що ви використовуєте дробову риску (тобто "
+"<strong>/</strong>).</li>\n"
 "</ul>"
 
 msgctxt "error_redirectLoop_title"
@@ -513,11 +549,13 @@ msgstr "Неналежне перенаправлення на сторінці"
 msgctxt "error_redirectLoop_message"
 msgid ""
 "<ul>\n"
-"  <li>This problem can sometimes be caused by disabling or refusing to accept cookies.</li>\n"
+"  <li>This problem can sometimes be caused by disabling or refusing to "
+"accept cookies.</li>\n"
 "</ul>"
 msgstr ""
 "<ul>\n"
-"  <li>Інколи ця проблема може бути спричиненою вимкненням або забороною приймати куки.</li>\n"
+"  <li>Інколи ця проблема може бути спричиненою вимкненням або забороною "
+"приймати куки.</li>\n"
 "</ul>"
 
 msgctxt "error_unsupportedprotocol_title"
@@ -527,11 +565,13 @@ msgstr "Незрозуміла адреса"
 msgctxt "error_unsupportedprotocol_message"
 msgid ""
 "<ul>\n"
-"  <li>You might need to install other software to open this address.</li>\n"
+"  <li>You might need to install other software to open this address.</li>"
+"\n"
 "</ul>"
 msgstr ""
 "<ul>\n"
-"  <li>Для відкриття даної адреси вам, можливо, необхідно встановити додаткове програмне забезпечення.</li>\n"
+"  <li>Для відкриття даної адреси вам, можливо, необхідно встановити "
+"додаткове програмне забезпечення.</li>\n"
 "</ul>"
 
 msgctxt "error_sslhandshake_title"
@@ -541,16 +581,19 @@ msgstr "Не вдалося встановити безпечне з’єдна�
 msgctxt "error_sslhandshake_message"
 msgid ""
 "<ul>\n"
-"  <li>This could be a problem with the server’s configuration, or it could be\n"
+"  <li>This could be a problem with the server’s configuration, or it "
+"could be\n"
 "someone trying to impersonate the server.</li>\n"
-"  <li>If you have connected to this server successfully in the past, the error may\n"
+"  <li>If you have connected to this server successfully in the past, the "
+"error may\n"
 "be temporary, and you can try again later.</li>\n"
 "</ul>"
 msgstr ""
 "<ul>\n"
 "  <li>Це може бути проблемою конфігурації сервера, або хтось намагається\n"
 " видати себе за цей сервер.</li>\n"
-"  <li>Якщо ви раніше успішно підключалися до цього сервера, помилка може \n"
+"  <li>Якщо ви раніше успішно підключалися до цього сервера, помилка може"
+" \n"
 "бути тимчасовою і ви можете повторити спробу пізніше.</li>\n"
 "</ul>"
 
@@ -591,8 +634,12 @@ msgstr "Зберегти зображення"
 #. an image). %1$s will be replaced with the long name of the app (e.g. Firefox
 #. Focus).
 msgctxt "contextmenu_image_warning"
-msgid "Saved and shared images <b>will not be deleted</b> when you erase %1$s history."
-msgstr "Збережені та поширені зображення <b>не видаляються</b> при стиранні історії %1$s."
+msgid ""
+"Saved and shared images <b>will not be deleted</b> when you erase %1$s "
+"history."
+msgstr ""
+"Збережені та поширені зображення <b>не видаляються</b> при стиранні "
+"історії %1$s."
 
 #. First run tour (page 1): Title
 msgctxt "firstrun_tracking_title"
@@ -601,8 +648,14 @@ msgstr "Переглядайте без думки, що за вами хтос�
 
 #. First run tour (page 1): Text
 msgctxt "firstrun_tracking_text"
-msgid "Automatically block online tracking while you browse. Then remove visited pages and cookies with a touch to the trash icon in the app or in your notifications."
-msgstr "Автоматично блокуйте стеження онлайн. Потім видаляйте відвідані сторінки та куки, торкнувшись піктограми смітника в програмі, або в панелі сповіщень."
+msgid ""
+"Automatically block online tracking while you browse. Then remove visited"
+" pages and cookies with a touch to the trash icon in the app or in your "
+"notifications."
+msgstr ""
+"Автоматично блокуйте стеження онлайн. Потім видаляйте відвідані сторінки "
+"та куки, торкнувшись піктограми смітника в програмі, або в панелі "
+"сповіщень."
 
 #. First run tour (page 2): Title
 msgctxt "firstrun_defaultbrowser_title"
@@ -613,8 +666,12 @@ msgstr "Прокачайте вашу приватність"
 #. app (e.g. Firefox Focus).
 #, c-format
 msgctxt "firstrun_defaultbrowser_text"
-msgid "Set %1$s as your default browser and get the benefits of private browsing when you link to the Web from other Android apps."
-msgstr "Встановіть %1$s своїм типовим браузером та отримайте переваги приватного перегляду при переході в Інтернет з інших програм Android."
+msgid ""
+"Set %1$s as your default browser and get the benefits of private browsing"
+" when you link to the Web from other Android apps."
+msgstr ""
+"Встановіть %1$s своїм типовим браузером та отримайте переваги приватного "
+"перегляду при переході в Інтернет з інших програм Android."
 
 #. First run tour (page 3): Title
 msgctxt "firstrun_breaking_title"
@@ -627,8 +684,12 @@ msgstr ""
 
 #. First run tour (page 3): Text
 msgctxt "firstrun_breaking_text"
-msgid "When the downside of blocking online trackers is a site that seems broken, turn off blocking with a tap to the tool menu."
-msgstr "Якщо блокування стеження пошкодило веб-сторінку, вимкніть його, торкнувшись до меню."
+msgid ""
+"When the downside of blocking online trackers is a site that seems "
+"broken, turn off blocking with a tap to the tool menu."
+msgstr ""
+"Якщо блокування стеження пошкодило веб-сторінку, вимкніть його, "
+"торкнувшись до меню."
 
 msgctxt "firstrun_close_button"
 msgid "OK, got it!"
@@ -647,3 +708,22 @@ msgstr "Далі"
 msgctxt "content_blocking_disabled"
 msgid "-"
 msgstr "-"
+
+#. The title of a dialog we show when the user selected a menu action to add
+#. the current website as a shortcut to the home screen.
+msgctxt "dialog_addtohomescreen_title"
+msgid "Add to Home screen"
+msgstr ""
+
+#. Label of the action that will add the current website to the home screen
+#. (shown in the confirmation dialog).
+msgctxt "dialog_addtohomescreen_action_add"
+msgid "Add"
+msgstr ""
+
+#. Label of the action that will close the dialog and not add anything to the
+#. home screen (shown in the confirmation dialog).
+msgctxt "dialog_addtohomescreen_action_cancel"
+msgid "Cancel"
+msgstr ""
+
