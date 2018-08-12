@@ -2,24 +2,28 @@
 # Copyright (C) 2017 ORGANIZATION
 # This file is distributed under the same license as the PROJECT project.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2017.
-# 
+#
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2018-06-07 15:00-0700\n"
+"POT-Creation-Date: 2018-08-12 11:41-0700\n"
 "PO-Revision-Date: 2018-06-08 13:23+0000\n"
 "Last-Translator: 新垣结衣松冈茉优长泽雅美门胁麦上野树里石原里美 <eloli@foxmail.com>\n"
+"Language: zh_Hans_CN\n"
 "Language-Team: zh_Hans_CN <LL@li.org>\n"
-"Language: zh_CN\n"
+"Plural-Forms: nplurals=1; plural=(0)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.4.0\n"
-"X-Generator: Pontoon\n"
 
+#. #######################################################################################
+#. ## Put only strings into this file that should be translated. Move all
+#. other strings ##
+#. ## into a separate file like strings_references.xml
+#. ##
 #. Label used for buttons, e.g. in dialogs
 msgctxt "action_cancel"
 msgid "Cancel"
@@ -192,10 +196,12 @@ msgid ""
 "  <ul>\n"
 "    <li>Search and browse right in the app</li>\n"
 "    <li>Block trackers (or update settings to allow trackers)</li>\n"
-"    <li>Erase to delete cookies as well as search and browsing history</li>\n"
+"    <li>Erase to delete cookies as well as search and browsing "
+"history</li>\n"
 "  </ul>\n"
 "</p>\n"
-"<p>%1$s is produced by Mozilla. Our mission is to foster a healthy, open Internet.<br/>\n"
+"<p>%1$s is produced by Mozilla. Our mission is to foster a healthy, open "
+"Internet.<br/>\n"
 "<a href=\"%2$s\">Learn more</a></p>"
 msgstr ""
 "<p>%1$s 让您掌控线上生活。</p>\n"
@@ -263,6 +269,18 @@ msgstr "数据收集与使用"
 msgctxt "preference_category_search"
 msgid "Search"
 msgstr "搜索"
+
+#. Title of "switch" preference that enables/disables search suggestions
+msgctxt "preference_show_search_suggestions"
+msgid "Get search suggestions"
+msgstr ""
+
+#. Description of the preference that enables/disables search suggestions
+#. %1$s will be replaced by the app name (e.g. Firefox Focus)
+#, c-format
+msgctxt "preference_show_search_suggestions_summary"
+msgid "%1$s will send what you type in the address bar to your search engine"
+msgstr ""
 
 #. This label is shown below the name of the default search engine in settings
 msgctxt "preference_search_engine_default"
@@ -433,7 +451,9 @@ msgid "Block social trackers"
 msgstr "拦截社交跟踪器"
 
 msgctxt "preference_privacy_block_social_summary"
-msgid "Embedded on sites to track your visits and to display functionality like share buttons"
+msgid ""
+"Embedded on sites to track your visits and to display functionality like "
+"share buttons"
 msgstr "嵌入到网站上从而跟踪您的访问和显示分享按钮"
 
 msgctxt "preference_privacy_block_content"
@@ -463,6 +483,23 @@ msgctxt "preference_privacy_should_block_cookies_yes_option"
 msgid "Yes"
 msgstr "是"
 
+#. Preference Title: Biometrics can be used to unlock Focus if the previous
+#. session's data was not erased by the user.
+msgctxt "preference_security_biometric"
+msgid "Use fingerprint to unlock app"
+msgstr ""
+
+#. Preference Summary: Biometrics (iris scan, fingerprint, or facial scan) can
+#. be used to unlock Focus if the app had a URL         open when the app was
+#. last run to ensure that only the phone's owner can view a previous session.
+#. %1$s will be replaced by the app name (e.g. Firefox Focus)
+#, c-format
+msgctxt "preference_security_biometric_summary"
+msgid ""
+"Your fingerprint can unlock %1$s if a URL is already opened in the app. "
+"Stealth will be turned on."
+msgstr ""
+
 #. Preference Title: Secure Mode is a setting that prevents the app's content
 #. to show up in the "recent apps" screen          and prevents the user from
 #. taking screenshots or casting the app to other displays.
@@ -474,11 +511,15 @@ msgstr "隐形"
 #. that prevents the      app's content (in our case especially the content of
 #. webpages) to show up in the "recent apps"      screen. Additionally Android
 #. will prevent the user from taking screenshots or casting the app      to
-#. other displays. However we try to keep this description short and brief to
-#. avoid confusion.
+#. other displays.
+#, fuzzy
 msgctxt "preference_privacy_stealth_summary"
-msgid "Hide webpages when switching apps"
+msgid "Hide webpages when switching apps and block taking screenshots."
 msgstr "切换应用时隐藏网页"
+
+msgctxt "preference_category_security"
+msgid "Security"
+msgstr ""
 
 msgctxt "preference_category_performance"
 msgid "Performance"
@@ -531,7 +572,9 @@ msgstr "详细了解"
 #. %1$s will be replaced with the name of the app (e.g. Firefox Focus)
 #, c-format
 msgctxt "preference_mozilla_telemetry_summary2"
-msgid "Mozilla strives to collect only what we need to provide and improve %1$s for everyone."
+msgid ""
+"Mozilla strives to collect only what we need to provide and improve %1$s "
+"for everyone."
 msgstr "Mozilla 坚持仅收集用来为大众改进 %1$s 所必需的数据。"
 
 #. In-app link (in settings) to Focus privacy notice.
@@ -569,6 +612,12 @@ msgstr "移除搜索引擎"
 msgctxt "preference_search_remove"
 msgid "Remove"
 msgstr "移除"
+
+#. Title: Homescreen tips settings toggle to determine whether or not tips are
+#. displayed when      a user first launches the app.
+msgctxt "preference_homescreen_tips"
+msgid "Show home screen tips"
+msgstr ""
 
 #. Clickable action text that shows when user long-presses on a search engine
 #. search field (this is similar to paste or copy when long-pressing a text
@@ -701,6 +750,13 @@ msgid "Return to previous app"
 msgstr "返回之前的应用"
 
 #. Content description (not visible, for screen readers etc.): This is the
+#. description for the ImageView in the menu that displays          the number
+#. of trackers blocked for the current session
+msgctxt "content_description_trackers_blocked"
+msgid "Number of trackers blocked"
+msgstr ""
+
+#. Content description (not visible, for screen readers etc.): This is the
 #. description for the switch in the menu that temporarily disables/enables
 #. content blocking for the current session
 msgctxt "content_description_blocking_switch"
@@ -735,7 +791,9 @@ msgstr "寻找可以打开此链接的应用"
 #. Google Play).
 #, c-format
 msgctxt "external_app_prompt_no_app"
-msgid "None of the apps on your device are able to open this link. You can leave %1$s to search %2$s for an app that can."
+msgid ""
+"None of the apps on your device are able to open this link. You can leave"
+" %1$s to search %2$s for an app that can."
 msgstr "您的设备上的应用都不能打开此链接。您可以离开 %1$s，到 %2$s 找找适合的应用。"
 
 #. This label is shown above a list of apps that can be used to open a given
@@ -794,8 +852,10 @@ msgstr "无法连接"
 msgctxt "error_connectionfailure_message"
 msgid ""
 "<ul>\n"
-"        <li>The site could be temporarily unavailable or too busy. Try again in a few moments.</li>\n"
-"        <li>If you are unable to load any pages, check your mobile device’s data or Wi-Fi connection.</li>\n"
+"        <li>The site could be temporarily unavailable or too busy. Try "
+"again in a few moments.</li>\n"
+"        <li>If you are unable to load any pages, check your mobile "
+"device’s data or Wi-Fi connection.</li>\n"
 "      </ul>"
 msgstr ""
 "<ul>\n"
@@ -817,7 +877,8 @@ msgid ""
 "        <li>Check the address for typing errors such as\n"
 "          <strong>ww</strong>.example.com instead of\n"
 "          <strong>www</strong>.example.com</li>\n"
-"        <li>If you are unable to load any pages, check your device’s data or Wi-Fi connection.</li>\n"
+"        <li>If you are unable to load any pages, check your device’s data"
+" or Wi-Fi connection.</li>\n"
 "      </ul>"
 msgstr ""
 "<ul>\n"
@@ -834,8 +895,10 @@ msgstr "地址无效"
 msgctxt "error_malformedURI_message"
 msgid ""
 "<ul>\n"
-"  <li>Web addresses are usually written like <strong>http://www.example.com/</strong></li>\n"
-"  <li>Make sure that you’re using forward slashes (i.e. <strong>/</strong>).</li>\n"
+"  <li>Web addresses are usually written like "
+"<strong>http://www.example.com/</strong></li>\n"
+"  <li>Make sure that you’re using forward slashes (i.e. "
+"<strong>/</strong>).</li>\n"
 "</ul>"
 msgstr ""
 "<ul>\n"
@@ -850,7 +913,8 @@ msgstr "此页面不正确地重定向"
 msgctxt "error_redirectLoop_message"
 msgid ""
 "<ul>\n"
-"  <li>This problem can sometimes be caused by disabling or refusing to accept cookies.</li>\n"
+"  <li>This problem can sometimes be caused by disabling or refusing to "
+"accept cookies.</li>\n"
 "</ul>"
 msgstr ""
 "<ul>\n"
@@ -864,7 +928,8 @@ msgstr "无法理解该地址"
 msgctxt "error_unsupportedprotocol_message"
 msgid ""
 "<ul>\n"
-"  <li>You might need to install other software to open this address.</li>\n"
+"  <li>You might need to install other software to open this address.</li>"
+"\n"
 "</ul>"
 msgstr ""
 "<ul>\n"
@@ -878,9 +943,11 @@ msgstr "安全连接失败"
 msgctxt "error_sslhandshake_message"
 msgid ""
 "<ul>\n"
-"  <li>This could be a problem with the server’s configuration, or it could be\n"
+"  <li>This could be a problem with the server’s configuration, or it "
+"could be\n"
 "someone trying to impersonate the server.</li>\n"
-"  <li>If you have connected to this server successfully in the past, the error may\n"
+"  <li>If you have connected to this server successfully in the past, the "
+"error may\n"
 "be temporary, and you can try again later.</li>\n"
 "</ul>"
 msgstr ""
@@ -931,7 +998,9 @@ msgstr "在新标签页打开链接"
 #. an image). %1$s will be replaced with the long name of the app (e.g. Firefox
 #. Focus).
 msgctxt "contextmenu_image_warning"
-msgid "Saved and shared images <b>will not be deleted</b> when you erase %1$s history."
+msgid ""
+"Saved and shared images <b>will not be deleted</b> when you erase %1$s "
+"history."
 msgstr "清除 %1$s 的历史记录时，<b>不会删除</b>已保存和已分享的图像。"
 
 #. First run tour (Default browser): Title
@@ -941,7 +1010,9 @@ msgstr "强化您的隐私"
 
 #. First run tour (Default browser): Text.
 msgctxt "firstrun_defaultbrowser_text2"
-msgid "Take private browsing to the next level. Block ads and other content that can track you across sites and bog down page load times."
+msgid ""
+"Take private browsing to the next level. Block ads and other content that"
+" can track you across sites and bog down page load times."
 msgstr "隐私浏览模式变得更强大了。能拦截广告，还能拦截在不同网站跟踪您，又拖慢网页载入的内容。"
 
 #. First run tour (Search): Title
@@ -951,7 +1022,9 @@ msgstr "用你的方式搜你所寻"
 
 #. First run tour (Search): Text
 msgctxt "firstrun_search_text"
-msgid "Searching for something different? Choose another default search engine in Settings."
+msgid ""
+"Searching for something different? Choose another default search engine "
+"in Settings."
 msgstr "想搜点不一样的东西？可在设置里选择换个默认搜索引擎。"
 
 #. First run tour (Shortcut): Title
@@ -963,7 +1036,9 @@ msgstr "在主屏幕中添加快捷方式"
 #. app (e.g. Firefox Focus)
 #, c-format
 msgctxt "firstrun_shortcut_text"
-msgid "Return to your favorite sites in %1$s quickly. Just select \"Add to Home screen\" from the %1$s menu."
+msgid ""
+"Return to your favorite sites in %1$s quickly. Just select \"Add to Home "
+"screen\" from the %1$s menu."
 msgstr "快速用 %1$s 回到您喜爱的网站。只需在 %1$s 菜单中选择“添加到主屏幕”。"
 
 #. First run tour (Privacy): Title
@@ -975,7 +1050,9 @@ msgstr "让隐私成为一种习惯"
 #. app (e.g. Firefox Focus)
 #, c-format
 msgctxt "firstrun_privacy_text"
-msgid "Set %1$s as your default browser and get the benefits of private browsing when you open webpages from other apps."
+msgid ""
+"Set %1$s as your default browser and get the benefits of private browsing"
+" when you open webpages from other apps."
 msgstr "将 %1$s 设为您的默认浏览器，用其他应用打开网页时即可享受隐私浏览。"
 
 msgctxt "firstrun_close_button"
@@ -1037,7 +1114,9 @@ msgstr "隐私浏览会话"
 #. https://github.com/mozilla-mobile/focus-android/issues/863#issuecomment-324105723
 #, c-format
 msgctxt "notification_browsing_session_channel_description"
-msgid "Notifications let you erase your %1$s session with a tap. You don’t need to open the app or see what’s running in your browser."
+msgid ""
+"Notifications let you erase your %1$s session with a tap. You don’t need "
+"to open the app or see what’s running in your browser."
 msgstr "通知您可以一键清除您的 %1$s 浏览记录。清除无需打开应用或查看浏览器中的内容。"
 
 #. Label for a button in the "tabs tray" to erase the browsing history (closes
@@ -1057,14 +1136,18 @@ msgstr "下载 Firefox"
 #. Text shown in the "Your rights" screen.     %1$s will be replaced with the
 #. name of the app (e.g. Firefox Focus)
 msgctxt "your_rights_content1"
-msgid "%1$s is free and open source software made by Mozilla and other contributors."
+msgid ""
+"%1$s is free and open source software made by Mozilla and other "
+"contributors."
 msgstr "%1$s 是由 Mozilla 及贡献者制作的一款自由的开源软件。"
 
 #. Text shown in the "Your rights" screen.     %1$s will be replaced with the
 #. name of the app (e.g. Firefox Focus)     %2$s will be replaced with a URL
 #. linking to the MPL (e.g. https://www.mozilla.org/en-US/MPL/)
 msgctxt "your_rights_content2"
-msgid "%1$s is made available to you under the terms of the <a href=\"%2$s\">Mozilla Public License</a> and other open source licenses."
+msgid ""
+"%1$s is made available to you under the terms of the <a "
+"href=\"%2$s\">Mozilla Public License</a> and other open source licenses."
 msgstr "%1$s 依照 <a href=\"%2$s\">Mozilla 公共许可证</a>及其他一些开源许可证向您授权。"
 
 #. Text shown in the "Your rights" screen.     %1$s will be replaced with the
@@ -1073,15 +1156,21 @@ msgstr "%1$s 依照 <a href=\"%2$s\">Mozilla 公共许可证</a>及其他一些�
 #. https://www.mozilla.org/foundation/trademarks/policy/)
 msgctxt "your_rights_content3"
 msgid ""
-"You are not granted any rights or licenses to the trademarks of the Mozilla Foundation or any party, including the Mozilla, Firefox or %1$s names or logos. Additional information may be found <a "
+"You are not granted any rights or licenses to the trademarks of the "
+"Mozilla Foundation or any party, including the Mozilla, Firefox or %1$s "
+"names or logos. Additional information may be found <a "
 "href=\"%2$s\">here</a>."
-msgstr "您没有取得 Mozilla 基金会或任何一方的商标的任何权利或许可，包括 Mozilla、Firefox 和 %1$s 名称或徽标的许可。有关信息请查阅<a href=\"%2$s\">此处</a>。"
+msgstr ""
+"您没有取得 Mozilla 基金会或任何一方的商标的任何权利或许可，包括 Mozilla、Firefox 和 %1$s "
+"名称或徽标的许可。有关信息请查阅<a href=\"%2$s\">此处</a>。"
 
 #. Text shown in the "Your rights" screen.     %1$s will be replaced with the
 #. name of the app (e.g. Firefox Focus)     %2$s will be replaced with a URL
 #. linking to the list of licenses used by the dependencies.
 msgctxt "your_rights_content4"
-msgid "Additional source code for %1$s is available under various other free and open source <a href=\"%2$s\">licenses</a>."
+msgid ""
+"Additional source code for %1$s is available under various other free and"
+" open source <a href=\"%2$s\">licenses</a>."
 msgstr "%1$s 其他源代码以各类自由和开源<a href=\"%2$s\">许可证</a>开放。"
 
 #. Text shown in the "Your rights" screen.     %1$s will be replaced with the
@@ -1090,8 +1179,13 @@ msgstr "%1$s 其他源代码以各类自由和开源<a href=\"%2$s\">许可证</
 #. tracking protection wiki page (e.g.
 #. https://wiki.mozilla.org/Security/Tracking_protection#Lists)
 msgctxt "your_rights_content5"
-msgid "%1$s also uses blocklists provided by Disconnect, Inc. as separate and independent works under the <a href=\"%2$s\">GNU General Public License v3</a>, and available <a href=\"%3$s\">here</a>."
-msgstr "%1$s 还使用 Disconnect 公司提供的阻止列表，它是以 <a href=\"%2$s\">GNU 通用公共许可证 v3</a> 提供的一个独立的作品，可在<a href=\"%3$s\">这里</a>找到。"
+msgid ""
+"%1$s also uses blocklists provided by Disconnect, Inc. as separate and "
+"independent works under the <a href=\"%2$s\">GNU General Public License "
+"v3</a>, and available <a href=\"%3$s\">here</a>."
+msgstr ""
+"%1$s 还使用 Disconnect 公司提供的阻止列表，它是以 <a href=\"%2$s\">GNU 通用公共许可证 v3</a> "
+"提供的一个独立的作品，可在<a href=\"%3$s\">这里</a>找到。"
 
 #. Text shown in prompts for GeckoView
 msgctxt "gv_prompt_username_hint"
@@ -1200,3 +1294,161 @@ msgstr "要求桌面版网站"
 msgctxt "custom_tab_copy_url_action"
 msgid "URL copied"
 msgstr "已复制网址"
+
+#. Description of what a user may find in the Advanced Setting category, used
+#. for debugging
+msgctxt "preference_advanced_summary"
+msgid "Developer tools"
+msgstr ""
+
+#. Title of Advanced Setting category
+msgctxt "preference_category_advanced"
+msgid "Advanced"
+msgstr ""
+
+#. Preference to enable remote debugging of the app via USB or Wi-Fi
+msgctxt "preference_remote_debugging"
+msgid "Remote debugging via USB/Wi-Fi"
+msgstr ""
+
+#. Title for the fingerprint authentication dialog box that is shown to the
+#. user when opening the app.      %1$s is replaced with the app name
+#, c-format
+msgctxt "biometric_auth_title"
+msgid "Unlock %1$s"
+msgstr ""
+
+#. Description for the fingerprint authentication dialog box that is shown to
+#. the user when opening the app
+msgctxt "biometric_auth_description"
+msgid "Touch the fingerprint sensor to continue."
+msgstr ""
+
+#. New session button for the fingerprint authentication dialog box that is
+#. shown to the user when opening the app.      When pressed, the user's
+#. previous session is cleared, and authentication is not required.
+msgctxt "biometric_auth_new_session"
+msgid "New Session"
+msgstr ""
+
+#. Description for the fingerprint authentication image. Used for
+#. accessibility purposes.
+msgctxt "biometric_auth_image_description"
+msgid "Fingerprint icon"
+msgstr ""
+
+#. Error text displayed when the user's fingerprint cannot be recognized upon
+#. re-entering the app.      This is displayed during the authentication flow
+#. as the app launches.
+msgctxt "biometric_auth_not_recognized_error"
+msgid "Fingerprint not recognized. Try again."
+msgstr ""
+
+#. Error text displayed when the user's fingerprint moved too quickly upon
+#. re-entering the app     This is displayed during the authentication flow as
+#. the app launches.
+msgctxt "biometric_auth_moved_too_quickly"
+msgid "Finger moved too fast. Try again."
+msgstr ""
+
+#. Title for the prompt to enable search suggestions
+msgctxt "enable_search_suggestion_title"
+msgid "Would you like to turn on search suggestions?"
+msgstr ""
+
+#. Description for the prompt to enable search suggestions         %1$s will
+#. be replaced by the app name (e.g. Firefox Focus)         %2$s will be
+#. replaced with "Learn more" which will be a tappable link         using the
+#. string: "enable_search_suggestion_subtitle_learnmore"
+#, c-format
+msgctxt "enable_search_suggestion_subtitle"
+msgid ""
+"To get search suggestions, %1$s needs to send what you type in the "
+"address bar to the search engine you've chosen. %2$s."
+msgstr ""
+
+#. String to be placed inside the string: enable_search_suggestion_subtitle,
+#. which will be a "Learn More" link.
+msgctxt "enable_search_suggestion_subtitle_learnmore"
+msgid "Learn more"
+msgstr ""
+
+#. Label used for the "NO button" for the prompt to enable search suggestions
+msgctxt "enable_search_suggestions_no"
+msgid "No"
+msgstr ""
+
+#. Label used for the "YES button" for the prompt to enable search suggestions
+msgctxt "enable_search_suggestions_yes"
+msgid "Yes"
+msgstr ""
+
+#. Message displayed when using a search engine that doesn't provide
+#. suggestions
+msgctxt "no_suggestions_message"
+msgid "Some search engines cannot show suggestions."
+msgstr ""
+
+#. Button to dismiss the message displayed  when using a search engine that
+#. doesn't provide suggestions
+msgctxt "dismiss_no_suggestions_prompt_button"
+msgid "Dismiss"
+msgstr ""
+
+#. Tips displayed on the home view
+#. Tip displayed on home view explaining how to disable tracking protection
+#. The new line here must be kept as the second half of the string is clickable
+#. for the user.
+msgctxt "tip_disable_tracking_protection"
+msgid ""
+"Site behaving unexpectedly?\n"
+" Try turning off Tracking Protection"
+msgstr ""
+
+#. Tip displayed on home view explaining how to add sites to homescreen
+#. The new line here must be kept as the second half of the string is clickable
+#. for the user.
+msgctxt "tip_add_to_homescreen"
+msgid ""
+"Get one-tap access to sites you use most\\n\n"
+"        Menu > Add to Home screen"
+msgstr ""
+
+#. Tip displayed on home view explaining how to make Focus the default browser
+#. Argument 1 is the app name (Firefox Focus/Firefox Klar/etc).     The new
+#. line here must be kept as the second half of the string is clickable for the
+#. user.
+#, c-format
+msgctxt "tip_set_default_browser"
+msgid ""
+"Open every link in %1$s\n"
+" Set %1$s as default browser"
+msgstr ""
+
+#. Tip displayed on home view explaining how to add a custom autocomplete URL
+#. The new line here must be kept as the second half of the string is clickable
+#. for the user.
+msgctxt "tip_autocomplete_url"
+msgid ""
+"Autocomplete URLs for sites you use most\n"
+" Long-press any URL in the address bar"
+msgstr ""
+
+#. Tip displayed on home view explaining how to add a custom autocomplete URL
+#. The new line here must be kept as the second half of the string is clickable
+#. for the user.
+msgctxt "tip_open_in_new_tab"
+msgid ""
+"Open a link in a new tab\n"
+" Long-press any link on a page"
+msgstr ""
+
+#. Tip displayed on home view explaining how to request the desktop version of
+#. a website.      The new line here must be kept as the second half of the
+#. string is clickable for the user.
+msgctxt "tip_request_desktop"
+msgid ""
+"Rather see the full desktop site?\\n\n"
+"    Menu > Request desktop site"
+msgstr ""
+
